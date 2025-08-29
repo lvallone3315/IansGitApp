@@ -7,6 +7,7 @@ int main()
 {
     std::cout << "Hello World!\n";
     std::cout << "Hello from a git repo\n";
+    std::cout << "Hello from github\n";
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu
